@@ -1,0 +1,21 @@
+cerca=5
+if(cerca<10):
+    print("atrás")
+elif(cerca<30):
+    print("lento")
+else:
+    print("adelante")
+media=20
+if(media<10):
+    print("atrás")
+elif(media<30):
+    print("lento")
+else:
+    print("adelante")
+lejos=50
+if(lejos<10):
+    print("atrás")
+elif(lejos<30):
+    print("lento")
+else:
+    print("adelante")
